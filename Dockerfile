@@ -1,4 +1,4 @@
-FROM alpine:3.23
+FROM alpine:3.25
 
 # install packages
 RUN apk upgrade --no-cache \
@@ -6,8 +6,8 @@ RUN apk upgrade --no-cache \
         libstdc++ \
         s6 setpriv
 
-ENV TEAMSPEAK_VERSION=3.13.7 \
-	TEAMSPEAK_CHECKSUM=359aac972679cfd98d62af51ddaf80e674cab166e13c6a835e81759097f9ba2e
+ENV TEAMSPEAK_VERSION=3.13.9 \
+	TEAMSPEAK_CHECKSUM=35049b080d23b001d32079eff0be1404f2d9784fbc7457887422ec134c095d5a
 
 # install teamspeak3
 RUN apk add --no-cache --virtual .fetch-deps ca-certificates tar \
