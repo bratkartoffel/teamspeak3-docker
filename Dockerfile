@@ -7,7 +7,7 @@ RUN apk upgrade --no-cache \
         s6 setpriv
 
 ENV TEAMSPEAK_VERSION=3.13.9 \
-	TEAMSPEAK_CHECKSUM=35049b080d23b001d32079eff0be1404f2d9784fbc7457887422ec134c095d5a
+	TEAMSPEAK_CHECKSUM=82f58acdb2cffafa993d43ecc884133b9c6d59d15ec0dafcd7bbcd0d476a8510
 
 # install teamspeak3
 RUN apk add --no-cache --virtual .fetch-deps ca-certificates tar \
